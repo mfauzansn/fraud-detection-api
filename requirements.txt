@@ -1,0 +1,23 @@
+# API Framework - Untuk membuat REST API
+fastapi
+uvicorn[standard]
+
+# Data Validation - Untuk validasi input data
+pydantic
+pydantic-settings
+
+# ML Libraries - Sama seperti Session 1
+scikit-learn
+xgboost
+pandas
+numpy
+joblib
+
+# Utilities
+python-dotenv
+python-multipart
+
+# Testing
+pytest
+httpx
+requests

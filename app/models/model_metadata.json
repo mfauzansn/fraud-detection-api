@@ -1,0 +1,33 @@
+{
+  "model_info": {
+    "model_type": "XGBoost",
+    "algorithm": "Gradient Boosting",
+    "training_date": "2025-11-19 17:15:58",
+    "model_size_mb": 0.21
+  },
+  "data_info": {
+    "n_features": 30,
+    "training_samples": 7500,
+    "test_samples": 2500,
+    "fraud_rate_train": 0.05,
+    "fraud_rate_test": 0.05
+  },
+  "performance_metrics": {
+    "test_accuracy": 0.9996,
+    "test_precision": 0.9920634920634921,
+    "test_recall": 1.0,
+    "test_f1": 0.9960159362549801,
+    "test_roc_auc": 1.0
+  },
+  "thresholds": {
+    "default": 0.5,
+    "optimal": 0.4,
+    "optimal_f1_score": 0.9960159362549801
+  },
+  "confusion_matrix": {
+    "true_negatives": 2374,
+    "false_positives": 1,
+    "false_negatives": 0,
+    "true_positives": 125
+  }
+}
